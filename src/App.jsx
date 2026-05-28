@@ -1,8 +1,11 @@
 import MainCounter from "./components/MainCounter"
+import "./App.css"
 
 function App(){
   return (
-    <MainCounter/>
+    <div className = "app">
+      <MainCounter/>
+    </div>
   )
 }
 export default App

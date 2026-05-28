@@ -1,3 +1,5 @@
+import "./MainCounter.css"
+
 import {useState} from 'react'
  
  function MainCounter(){
@@ -12,15 +14,25 @@ import {useState} from 'react'
         
     }
 
+    function reset (){
+        setCount(0)
+    }
+
     console.log(count)
+
     return (
-        <>
-        <button onClick = {()=>counter('minus')} // passing the functions as on click event handlers depending on the button
-        >-</button>
-        {count}
+        <div className = "counter-container">
+        {count>0&&<button onClick = {()=>counter('minus')} // passing the functions as on click event handlers depending on the button
+        >-</button>}
+        <p className="count-value">{count}</p>
         <button onClick = {()=>counter('add')}
         >+</button>
-        </>
+            <div>
+                <button onClick = {reset} className='reset-button'>
+                reset
+                </button>
+            </div>
+        </div>
     )
 };
 

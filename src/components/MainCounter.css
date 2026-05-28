@@ -1,0 +1,9 @@
+.counter-container{
+display: flex;
+gap: 100px;
+flex-direction: row;
+}
+
+.reset-button{
+    align-items: center;
+}
